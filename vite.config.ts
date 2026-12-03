@@ -16,6 +16,7 @@ export default defineConfig({
         work: resolve(__dirname, "index.html"),
         about: resolve(__dirname, "about/index.html"),
         offHours: resolve(__dirname, "off-hours/index.html"),
+        weilan: resolve(__dirname, "weilan-planet/index.html"),
       },
     },
   },

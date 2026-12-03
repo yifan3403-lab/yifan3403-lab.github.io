@@ -1,7 +1,7 @@
 import resumePdf from "./assets/Adriana_Wang_Resume.pdf?url"
 // All site copy and links live here, so text changes never require touching layout code.
 import coverBay from "./assets/cover-baygenius-bayer.png"
-import coverWei from "./assets/cover-weilan.jpg"
+import coverWei from "./assets/weilan/cover-award.jpg"
 import coverPos from "./assets/cover-poswell-sketch.png"
 
 export const SITE = {
@@ -32,13 +32,14 @@ export interface Project {
   coverFit?: "cover" | "contain"
   /** Space around a "contain" cover, e.g. "10%". */
   coverPad?: string
+  /** CSS object-position for a "cover" image, e.g. "50% 30%". */
+  coverPos?: string
   /** Background behind the cover image (for transparent PNGs). */
   coverBg?: string
   /** Case study URL. Empty = not clickable. */
   link: string
 }
 
-// NOTE: the Weilan cover is a placeholder from the PDF portfolio; confirm the photo can be published.
 export const PROJECTS: Project[] = [
   {
     name: "BayGenius",
@@ -61,8 +62,9 @@ export const PROJECTS: Project[] = [
     tint: "#DFEBF7",
     deep: "#2A5A8C",
     cover: coverWei,
-    coverAlt: "A hand using the white planet-shaped interaction panel with coloured character tags",
-    link: "",
+    coverAlt: "The Red Dot Design Concept 2025 certificate next to the winner board showing Weilan Planet",
+    coverPos: "50% 30%",
+    link: "weilan-planet/index.html",
   },
   {
     name: "PosWell",
